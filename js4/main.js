@@ -30,3 +30,7 @@ if(r == "gg"){
 }else{
     console.log("okk");
 }
+
+let k = "z";
+
+k === "z" ? console.log("time") : console.log("keep");
