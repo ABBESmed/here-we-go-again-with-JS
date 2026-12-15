@@ -44,3 +44,15 @@ Name === "eack" ? console.log("eack")
 : Name1 === "ahmed" ? console.log("ahmed")
 : Name3 === "spma" ? console.log("spma")
 : console.log("none");
+
+let MyAge = 30;
+console.log(`My age is ${MyAge || 22}`);
+
+let Tall = 5.3;
+
+// only for ?? nullish operato 
+let wat = null; // null
+let mer;  // undefined
+console.log(Tall);
+console.log(wat ?? 36);
+console.log(mer ?? 6);
