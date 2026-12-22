@@ -30,3 +30,27 @@ function shrt(named){
 }
 let rr = shrt("mohammed");
 console.log(rr);
+
+function hii(){
+    console.log("hi");
+}
+let errd = hii;
+errd();
+
+let si = function(){
+    console.log("heeelllloooo");
+}
+si();
+
+
+function yo(name){
+    name();
+}
+yo(function(){
+    console.log("yo");
+})
+
+
+setTimeout(function(){
+    console.log("helloooooo anata"); 
+}, 3000);
