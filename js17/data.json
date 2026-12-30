@@ -1,0 +1,11 @@
+{
+    "string":"Mohammed",
+    "number":28,
+    "obj": {
+        "st": "zoheir",
+        "num": 999
+    },
+    "arr": ["med", "abb", 87],
+    "null": null,
+    "boolean": true
+}
